@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Une petite surprise ❤️</title>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;700&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+
+<link rel="stylesheet" href="style.css">
+
+</head>
+<body>
+<button id="toggleMusic" title="Musique">🎵</button>
+<audio id="music" loop preload="auto">
+    <source src="musique.mpeg" type="audio/mpeg">
+    Votre navigateur ne supporte pas l'audio.
+</audio>
+
+<!-- Page 1 -->
+
+<section id="welcome" class="page active">
+
+<div class="envelope" id="envelope">
+
+    <div class="envelope-back"></div>
+
+    <div class="letter">
+        <h3>💌</h3>
+        <p>Pour toi...</p>
+    </div>
+
+    <div class="flap"></div>
+
+    <div class="seal">
+        ❤
+    </div>
+
+</div>
+
+<h2>Touche la lettre</h2>
+
+</section>
+
+<!-- Page 2 -->
+
+<section id="question" class="page">
+
+<div class="card">
+
+<h5>Pour toi ❤️</h5>
+
+<h1>Ça te dit un rendez-vous avec moi ?</h1>
+
+<p>
+
+J'aimerais passer un vrai moment avec toi...
+
+Pas derrière un écran,
+
+mais en face de toi.
+
+</p>
+
+<div class="buttons">
+
+<button id="yes">Oui ❤️</button>
+
+<button id="no">Non</button>
+
+</div>
+
+</div>
+
+</section>
+
+<!-- Page 3 -->
+
+<section id="planning" class="page">
+
+<div class="card">
+
+<h2>Choisissons notre rendez-vous 🥰</h2>
+
+<label>Activité</label>
+
+<select>
+
+<option>Cinéma 🎬</option>
+
+<option>Restaurant 🍽</option>
+
+<option>Café ☕</option>
+
+<option>Balade 🌅</option>
+
+<option>Laisse-moi te surprendre ❤️</option>
+
+</select>
+
+<label>Date</label>
+
+<input type="date">
+
+<label>Heure</label>
+
+<input type="time">
+
+<label>Un petit mot ?</label>
+
+<textarea placeholder="Écris ici..."></textarea>
+
+<button id="confirm">
+
+Confirmer ❤️
+
+</button>
+
+</div>
+
+</section>
+
+<!-- Page 4 -->
+
+<section id="success" class="page">
+
+<div class="success-box">
+
+<h1>❤️ C'est noté ❤️</h1>
+
+<h2>J'ai déjà hâte de te voir.</h2>
+
+<p>
+
+Merci d'avoir accepté.
+
+Je te promets un moment inoubliable.
+
+</p>
+
+<div class="hearts">
+
+❤ ❤ ❤
+
+</div>
+
+</div>
+
+</section>
+
+<script src="script.js"></script>
+
+</body>
+</html>
